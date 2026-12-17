@@ -1,0 +1,26 @@
+{
+  "rtsp_host": "0.0.0.0",
+  "rtsp_port": 8554,
+  "transport": "tcp",
+  "video_mode": "copy",
+  "audio_mode": "copy",
+  "backend": "auto",
+  "loop": true,
+  "api_port": 9997,
+  "rtp_port": 8000,
+  "rtcp_port": 8001,
+  "streams": [
+    {
+      "id": "door",
+      "file": "D:\\media\\door.mp4",
+      "name": "door",
+      "port": 8554
+    },
+    {
+      "id": "hall",
+      "file": "D:\\media\\hall.mp4",
+      "name": "hall",
+      "port": 8555
+    }
+  ]
+}

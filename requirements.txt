@@ -1,0 +1,8 @@
+# 桌面窗口使用 Python 自带的 tkinter，不需要安装本文件里的包。
+# 运行时另外需要本机可执行文件：
+#   ffmpeg、ffprobe    必需，用于读文件并推流
+#   ffplay             可选，窗口里的“预览”会用到
+#   mediamtx           可选；有它时多路流共用一个端口，并可被多个客户端同时观看
+#
+# 下面这个依赖只给 examples/opencv_client.py 使用。
+opencv-python>=4.8

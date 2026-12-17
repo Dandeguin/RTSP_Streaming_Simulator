@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runtime/
+config.json
+bin/*.exe
+bin/*.zip
